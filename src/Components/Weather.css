@@ -1,0 +1,127 @@
+.weather{
+    place-self: center;
+    padding: 40px;
+    border-radius: 10px;
+    background-image: linear-gradient(45deg, #2f4680, #500ae4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* .search-bar input{
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    border-left: 25px;
+    color: #626262;
+    background-color: #ebfffc;
+    font-size: 18px;
+} */
+
+.search-bar input {
+    height: 50px;
+    width: 100%;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    color: #333;
+    background: linear-gradient(135deg, #ebfffc, #dff6f3);
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Focus effect */
+.search-bar input:focus {
+    box-shadow: 0 0 0 3px rgba(0, 200, 150, 0.2);
+    background: #ffffff;
+}
+
+/* Placeholder styling */
+.search-bar input::placeholder {
+    color: #999;
+    font-size: 14px;
+}
+
+/* Hover effect */
+.search-bar input:hover {
+    transform: scale(1.02);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #ebfffc, #dff6f3);
+    border-radius: 40px;
+    padding: 5px 15px;
+    width: 300px;
+}
+
+/* Input */
+.search-bar input {
+    flex: 1;
+    height: 40px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Search Icon */
+.search-bar img {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    
+    opacity: 0.7;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover effect on icon */
+.search-bar img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+}
+.weather-icon{
+    width: 150px;
+    margin: 30px 0;
+
+}
+.temperatue{
+    color: #fff;
+    font-size: 80px;
+    line-height: 1;
+}
+.location{
+    color: #fff;
+    font-size: 40px;
+}
+.weather-data{
+    width: 100%;
+    margin: 40px;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+.weather-data .col{
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 22px;
+}
+.weather-data .col span{
+    display: block;
+    font-size: 16px;
+}
+.weather-data .col img{
+    width: 26px;
+    margin-top: 10px;
+}
